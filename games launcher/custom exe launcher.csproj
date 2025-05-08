@@ -127,9 +127,6 @@
     <EmbeddedResource Include="SelApp.resx">
       <DependentUpon>SelApp.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Tile1.resx">
-      <DependentUpon>Tile1.cs</DependentUpon>
-    </EmbeddedResource>
     <None Include="custom exe launcher_TemporaryKey.pfx" />
     <None Include="packages.config" />
     <None Include="Properties\app.manifest" />
@@ -148,9 +145,6 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\exe.jpg" />
-  </ItemGroup>
-  <ItemGroup>
     <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
       <Visible>False</Visible>
       <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
@@ -164,6 +158,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="icon.ico" />
+    <Content Include="Resources\exe.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
