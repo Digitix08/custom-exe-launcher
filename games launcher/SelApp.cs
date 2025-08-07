@@ -22,7 +22,7 @@ namespace custom_exe_launcher
             InitializeComponent();
         }
 
-        private void SelApp_Load(object sender, EventArgs e)
+        private async void SelApp_Load(object sender, EventArgs e)
         {
             Apps = AppsLocation + "\\apps.csv";
             if (!File.Exists(Apps))
@@ -38,7 +38,7 @@ namespace custom_exe_launcher
                 try { ps.Invoke(); }
                 catch (System.Management.Automation.ParseException) { MessageBox.Show("Invalid code!"); }
             }
-            startText();
+            await startText();
         }
 
         private async Task startText()
